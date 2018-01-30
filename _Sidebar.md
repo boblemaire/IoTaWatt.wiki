@@ -15,5 +15,5 @@
 * [File Manager and Editor](https://github.com/boblemaire/IoTaWatt/wiki/File-Manager-and-Editor) 
 * [Message Log](https://github.com/boblemaire/IoTaWatt/wiki/Message-Log)
 * [Three Phase Power Monitoring](https://github.com/boblemaire/IoTaWatt/wiki/Three-Phase-Power-Monitoring)
-   * [Configuring Explict](https://github.com/boblemaire/IoTaWatt/wiki/Configuring-Explicit-Reference)
+   * [Configuring Direct](https://github.com/boblemaire/IoTaWatt/wiki/Configuring-Direct-Reference)
    * [Configuring Derived](https://github.com/boblemaire/IoTaWatt/wiki/Configuring-Derived-Reference)
