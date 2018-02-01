@@ -10,7 +10,7 @@ The current revision of IotaWatt is tailored to working with a hardware offering
 
 ***
 
-#### **Warning! Electricity can be dangerous.**
+#### **Warning! Electricity is dangerous.**
 
 This project describes a device that uses sensors in proximity to line voltage AC circuits. Installation of sensors inside electrical distribution panels should only be done by a qualified electrician.  Others do so at their own risk. Any cautionary advice contained in this guide should not be considered a substitute for experience and training. Please error on the side of caution and seek qualified assistance with all procedures relating to line voltage circuits.
 
