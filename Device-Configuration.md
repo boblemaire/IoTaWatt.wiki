@@ -2,11 +2,11 @@ Successful startup will be indicated by a dull green glow on the LED.  If the LE
 
 After successful startup, you can connect to the device with your web browser and run the configuration app. Use the url: iotawatt.local to run the app, or if your device has been renamed, use that name.local.  The configuration app starts with a row of buttons:
 
-![Config Main Menu](https://screenshots.firefoxusercontent.com/images/322951fb-5bed-4bb1-b26d-c421b5e5a639.png)
+![Config Main Menu](http://iotawatt.com/Images/wiki/main_menu.png)
 
 Hover over Setup and then click Device in the dropdown menu.
 
-![Config Device](https://screenshots.firefoxusercontent.com/images/57f11218-cf18-4b99-b343-5cfbdf8ce16f.png)
+![Config Device](http://iotawatt.com/Images/wiki/config_device.png)
 
 You can change the **Device name** to another 8 character name, or leave it IotaWatt.  Remember, from now on, [Device name].local will be the name that you will use to access the device from your browser, and the Device name will be the password that you must use to configure for a different WiFi network.
 
