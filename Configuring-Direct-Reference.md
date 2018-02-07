@@ -19,7 +19,7 @@ Name each of the phases to uniquely identify each reference.  You can use phase_
 
 Now start adding your CTs.  The twist here is that because more than one VT is configured, an additional selection box is displayed to specify which VT is associated with the phase of that particular CT.
 
-![Three Phase VT selection](http://iotawatt.com/Images/wiki/direct_3ph_ct.png)
+![Three Phase VT selection](http://iotawatt.com/Images/wiki/direct_3ph_cts.png)
 
 If your service is consistently color coded, you should know the phase by the color of the conductor that you clamp the CT onto.
 
