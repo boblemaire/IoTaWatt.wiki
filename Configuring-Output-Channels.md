@@ -33,6 +33,6 @@ Some other useful outputs would be:
 * You can measure some (US) 240volt circuits with a single CT on one of the conductors, then create an output that multiplies that value by 2 to get the true watts.
 * Where the Main(s) are monitored and selected circuits within the panel are also measured, you can create an output that shows what the aggregate unmeasured usage is by subtracting the measured inputs from the Mains (or local use if PV).
 
-![Config Outputs Misc](https://screenshots.firefoxusercontent.com/images/b3e9b20b-7406-435e-ab94-a6e58f7c97ed.png)
-![Config Outputs Disp](https://screenshots.firefoxusercontent.com/images/a9cb6fa4-0399-4a04-8239-cdbc38798b82.png)
+![Config Outputs Misc](http://iotawatt.com/Images/wiki/config_output_misc.png)
+![Config Outputs Disp](http://iotawatt.com/Images/wiki/config_status_misc.png)
  
