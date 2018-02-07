@@ -16,13 +16,13 @@ Now in the input configuration menu, click the box for "Enable derived three-pha
 
 ![derived 3ph input](http://iotawatt.com/Images/wiki/derived_3ph_inputs.png)
 
-The configured input channels should now have "phase:**A**" appended to their descriptions. Now go to the status display and evaluate which of the inputs appear to be showing power that is half what is expected.  Note them and go back to the input configuration screen.
+The configured input channels should now have "phase:**A**" appended to their descriptions. Now go to the status display and evaluate which of the inputs appear to be showing power that is half what is expected.  Note them and go back to the input configuration screen.  If you know the relative phase of your circuits, you can just specify them now and fast-forward over this "trial and error" approach that follows.
 
 Edit each of the incorrect inputs in turn, changing the "Mains Phase" to phase B.
 ![Edit mains phase](http://iotawatt.com/Images/wiki/derived_3ph_cts.PNG)
 
 Now go back to the status display and see which inputs still appear to be half of the expected value, go back to the input menu and change those to phase C.
 
-The status display should now indicate the correct power for all of the phases.
+The status display should now indicate the correct power for all of the phase.
 
 One additional point.  Once you configure inputs to indicate mains phase B or C, the "Enable derived three-phase" checkbox will remain set and cannot be turned off unless all of the inputs are reconfigured back to phase A.
