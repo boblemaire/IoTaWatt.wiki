@@ -2,15 +2,15 @@ A prime component of electrical power is voltage.  Also, the AC line frequency i
 
 At this point, IoTaWatt doesn't know exactly what VT has been connected, and can only make generalizations about AC reference.  We need to tell it what VT has been used, or supply generic parameters for a VT that it doesn't recognize. While running the config app, click the "Configure Inputs" button:
 
-![Configure VT](https://screenshots.firefoxusercontent.com/images/b21a906d-c435-46e6-88b6-52470b24791f.png)
+![Configure VT](http://iotawatt.com/Images/wiki/config_inputs.png)
 
 Click on the "0" to edit the voltage channel:
 
-![Edit VT 0](https://screenshots.firefoxusercontent.com/images/2f44f403-9198-444d-8851-6bd7fe87bdaa.png)
+![Edit VT 0](http://iotawatt.com/Images/wiki/config_vt.png)
  
 Click the Model dropdown menu:
 
-![Model Dropdown Menu](http://iotawatt.com/Images/Screenshot51.png)
+![Model Dropdown Menu](http://iotawatt.com/Images/wiki/config_vt_model.png)
 
 If your make and model is listed, select it from the list.  At this point, you can just click SAVE and the standard calibration for your VT will be used.  That calibration should be good for all but the most discerning users.  If you have access to a very good voltmeter or other reliable high accuracy voltage reference, you can fine tune with the calibration procedure below, but for average users, you should be good to go on to the next step [Adding Power Channel CTs](https://github.com/boblemaire/IoTaWatt/wiki/Adding-Power-Channels-(CTs))
 
