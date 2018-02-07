@@ -1,1 +1,3 @@
 I was just perusing the Wiki and most of the images are not displaying.  I had uploaded them from Firefox screen shoots which are temporary.  Not sure how this all works, because in the past, updating the image source files didn't change the Wiki.  I had assumed they were somehow cached.  I'll recreate and update over the next few days (Feb 6).  Sorry for the inconvenience.
+
+Edit, making progress on this. Should finish Feb 7.
