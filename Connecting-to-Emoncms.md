@@ -4,11 +4,11 @@ Configuring an IoTaWatt to upload to Emoncms.org is easy.  First, go to Emoncms.
 
 After establishing an account, run the IoTaWatt configuration application, hover over the Setup menu button and click the Setup Web Server dropdown button.
 
-![Config Web Server](https://screenshots.firefoxusercontent.com/images/2f983559-45b1-42e9-8a44-5a4206e411d1.png)
+![Config Web Server](http://iotawatt.com/Images/wiki/config_server.png)
 
 Choose Emoncms. 
 
-![Config emoncms](https://screenshots.firefoxusercontent.com/images/462af76d-7bf9-4ea4-959a-cc3cc6ffbfbc.png)
+![Config emoncms](http://iotawatt.com/Images/wiki/config_emoncms.png)
 
 Here you will specify how IoTaWatt is to upload its data to Emoncms. 
 
