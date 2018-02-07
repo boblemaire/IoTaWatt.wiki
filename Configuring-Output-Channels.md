@@ -34,5 +34,5 @@ Some other useful outputs would be:
 * Where the Main(s) are monitored and selected circuits within the panel are also measured, you can create an output that shows what the aggregate unmeasured usage is by subtracting the measured inputs from the Mains (or local use if PV).
 
 ![Config Outputs Misc](http://iotawatt.com/Images/wiki/config_output_misc.png)
-![Config Outputs Disp](http://iotawatt.com/Images/wiki/config_status_misc.png)
+![Config Outputs Disp](http://iotawatt.com/Images/wiki/status_output_misc.png)
  
