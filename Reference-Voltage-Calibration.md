@@ -6,7 +6,7 @@ At this point, IoTaWatt doesn't know exactly what VT has been connected, and can
 
 Click on the "0" to edit the voltage channel:
 
-![Edit VT 0](http://iotawatt.com/Images/wiki/config_vt.png)
+![Edit VT 0](http://iotawatt.com/Images/wiki/config_vt0.png)
  
 Click the Model dropdown menu:
 
@@ -19,15 +19,15 @@ If your VT wasn't listed in the dropdown above, the generic entry is a reasonabl
 ### Calibration
 You will need a halfway decent voltage reference for this step.  If you don't have a decent true RMS voltmeter and can't borrow one, go out and get a Kill-a-Watt.  They cost less than $20 (some libraries lend them out) and I've found their voltage readings are quite accurate. 
 
-click ![Calibrate](http://iotawatt.com/Images/calibrate_button.PNG)
+click ![Calibrate](http://iotawatt.com/Images/wiki/calibrate_button.PNG)
 
-![Calibrate voltage](https://screenshots.firefoxusercontent.com/images/873a51d6-0da3-4810-846d-7ba4bf92ad2f.png)
+![Calibrate voltage](http://iotawatt.com/Images/wiki/calibrate_vt.png)
 
 Follow the instructions on the page. Increase or decrease the "cal" factor until the voltage shown settles down and is a pretty good match with your reference meter. It's not possible to match exactly.  .2V in a 120V installation is 0.2% variation.  A very good meter accuracy is 1% at best.  Just try to get the two to dwell around the same set of fractional digits.
 
 As instructed on the page, click save to record the calibration factor.  The new calibration factor will take effect immediately. Click the Status menu button to display the voltage:
 
-![input status screen](https://screenshots.firefoxusercontent.com/images/06d9207d-5586-403e-9cfd-2ff62ccad867.png)
+![input status screen](http://iotawatt.com/Images/wiki/status_voltage.png)
 
 Check that the voltage displayed is still in the ball park.  If not, repeat the calibration procedure.
 
