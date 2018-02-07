@@ -1,4 +1,4 @@
-(Note: This functionality is available with IoTaWatt release 02_02_28)
+(Note: This functionality is available with IoTaWatt release 02_02_29)
 
 As previously explained, real three-phase power measurement requires a reference voltage/phase signal that is in phase with the current signal from the circuit.  That means in three-phase systems, you need three voltage signals, each 120° from the others.  IoTaWatt can accommodate three different VTs, each on a different "leg" of the three-phase system to do this.  In IoTaWatt terminology, that method is called Explicit Reference.
 
@@ -14,16 +14,14 @@ If you've done everything correctly, your IoTaWatt status display should be disp
 
 Now in the input configuration menu, click the box for "Enable derived three-phase" at the bottom.
 
-![derived 3ph input](https://screenshotscdn.firefoxusercontent.com/images/a8befa90-45f8-42a4-a552-6e2179d8c8d2.png)
+![derived 3ph input](http://iotawatt.com/Images/wiki/derived_3ph_inputs.png)
 
 The configured input channels should now have "phase:**A**" appended to their descriptions. Now go to the status display and evaluate which of the inputs appear to be showing power that is half what is expected.  Note them and go back to the input configuration screen.
 
 Edit each of the incorrect inputs in turn, changing the "Mains Phase" to phase B.
-![Edit mains phase](https://screenshotscdn.firefoxusercontent.com/images/51a220a2-9209-43db-a0fb-e241a29d57ac.png)
+![Edit mains phase](http://iotawatt.com/Images/wiki/derived_3ph_cts.PNG)
 
 Now go back to the status display and see which inputs still appear to be half of the expected value, go back to the input menu and change those to phase C.
-
-![derived 3ph inputs](https://screenshotscdn.firefoxusercontent.com/images/91a8d4cc-23fa-4d4c-a595-a406cc077282.png)
 
 The status display should now indicate the correct power for all of the phases.
 
