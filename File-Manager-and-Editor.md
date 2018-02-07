@@ -8,7 +8,8 @@ The major functions are:
 
 The File Manager is accessed from the dropdown buttons in the Tools main menu.
 
-![File Manager](https://screenshots.firefoxusercontent.com/images/254d3e23-c8fe-41ae-899c-3d32569ed644.png)
+![File Manager](http://iotawatt.com/Images/wiki/file_manager.png)
+
 The left column is the file list.  Directories are not expanded but can be by clicking the + sign as in the typical paradigm.
 Action can be taken on individual files by right clicking and selecting from the options:
 * Edit
@@ -19,5 +20,5 @@ Files can be uploaded to the IoTaWatt by clicking the Browse button at the top a
 
 One of the most powerful features of this app is the editor. It's a version of the open [Ace Editor](https://ace.c9.io/) and is very fast and capable.  It's not particularly useful on mobile devices, but does very well on a keyboard equipped browser.  You will need to learn the keyboard shortcuts, but even with just a few of the usual suspects, you can be very productive (ctrl-S save, ctrl-Z undo, ctrl-F find, etc.)
 
-The IoTaWatt configuration app was developed exclusively using this editor and the IoTaWatt firmware file manager. In fact, that's the file that appears in the editor window when you start the file manager app.
+The IoTaWatt configuration app was developed exclusively using this editor and an IoTaWatt. In fact, that's the file that appears in the editor window when you start the file manager app.
  
