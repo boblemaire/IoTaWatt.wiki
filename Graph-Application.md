@@ -9,17 +9,17 @@ The local graphing feature is a fork of the Emoncms graphing application adapted
 
 From the configuration app click on the Graph main menu button.
 
-![Empty Graph](http://iotawatt.com/Images/graphblank.JPG)
+![Empty Graph](http://iotawatt.com/Images/wiki/graphblank.JPG)
 
 Press the Voltage, Power, and Energy tabs under **Feeds** to list your IotaWatt input and output channels. Select the Power tab and then select one or more of your channels listed there. Selecting Total_Power (actually an output channel that is the sum of Main_1 and Main_2) we get the following graph.
 
-![Total Power Graph](http://iotawatt.com/Images/graphtotalpower.JPG)
+![Total Power Graph](http://iotawatt.com/Images/wiki/graphtotalpower.JPG)
 
 Notice that the graph covers a 24 hour period. That's the default. You can select the period using the D, W, M, Y buttons at the top, and you can move the time frame left or right and zoom in or out. 
 
 Back to this graph. It reveals that average power is about 600 watts. To be precise, the mean power is 595 watts and the total power for the day was 14,300 watt-hours (14.3Kwh) as indicated in the feed statistics at the bottom. Wondering what might be causing those spikes at various times throughout the day, lets lay some other input channels on top.
 
-![Graph Multi Channel](http://iotawatt.com/Images/graphmultichannel.JPG)  
+![Graph Multi Channel](http://iotawatt.com/Images/wiki/graphmultichannel.JPG)  
 
 Now the story unfolds.  Most of the 1000 watt spikes are cycles of a point-of-use electric water heater in the Kitchen (Kitche_HW).  The big spike around 9pm is the Oven/Stove circuit, and the rest of the spikes seem to line up with kitchen appliances.
 
