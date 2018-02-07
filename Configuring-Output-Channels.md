@@ -14,7 +14,7 @@ This is the "calculator" interface that IoTaWatt uses to specify how to calculat
 
 So lets make an output channel that combined two main inputs called Main_1 and Main_2. We enter the name Total_power in the Name box and hover over the "inputs" button of the calculator to see a list of the inputs.
 
-![Config Output Total1](config_output_input)
+![Config Output Total1](http://iotawatt.com/Images/wiki/config_output_input.png)
 
 Select Main_1 from the list and it will appear in the calculator formula display.  Next press the + key, then repeat the input process selecting Main_2.
 
