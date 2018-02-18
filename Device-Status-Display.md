@@ -2,7 +2,7 @@
 
 The configuration app can provide a continuous updating display of the sample rates, running time, voltage, frequency, power and power-factor data that is being collected.  Simply click the **Status** button.
 
-![Status Display](https://screenshots.firefoxusercontent.com/images/3a992f9b-97a4-4d4c-acc9-a711c7de54cf.png)
+![Status Display](https://www.iotawatt.com/Images/wiki/status.png)
 #### Samples per AC cycle
 
 The recent average of the number of samples that the IoTaWatt collects each time it samples a channel. It will be around 630 if you are in a 60Hz country (As in the USA), or 750 if you are in a 50Hz country.
