@@ -1,6 +1,6 @@
 #### Overview
 
-The configuration app can provide a continuous updating display of the sample rates, running time, voltage, frequency, power and power-factor data that is being collected.  Simply click the **Input Channels Status** button.
+The configuration app can provide a continuous updating display of the sample rates, running time, voltage, frequency, power and power-factor data that is being collected.  Simply click the **Status** button.
 
 ![Status Display](https://screenshots.firefoxusercontent.com/images/3a992f9b-97a4-4d4c-acc9-a711c7de54cf.png)
 #### Samples per AC cycle
