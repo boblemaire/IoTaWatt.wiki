@@ -17,7 +17,7 @@ The time (dd:hh:mm:ss) that the IoTaWatt has been running since it was last rest
 
 #### Inputs
 
-Each of the configured input channels listed with their associated measurements. Voltage reference channels (typically channel 0) will show the present voltage.  Power channels will show the present load in watts. Notice that the "Office" watts are in a different color.  That means the CT is installed reversed and is reading negative current.  IoTaWatt is correcting the value and reporting the correct positive value.  The off-color is simply a way to let you know that the CT is reversed.
+Each of the configured input channels listed with their associated measurements. Voltage reference channels (typically channel 0) will show the present voltage.  Power channels will show the present load in watts. Notice that the "Fridge" channel name is preceded by the symbol ↺. That means the CT is installed reversed and is reading negative current.  IoTaWatt is correcting the value and reporting positive watts.  The symbol is simply a way to let you know that the CT is reversed.
 
 #### Outputs
 
