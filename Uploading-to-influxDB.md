@@ -1,3 +1,7 @@
+Note to APHA users:  This wiki reflects some changes that are not yet in the ALPHA release.  Specifically those relating to the units specification of the field-values.  It's a work in progress and will be done before this functionality advances beyond ALPHA.
+
+******************************************************************************************************************
+
 influxDB is a fast open-source time-series database package that runs on a variety of platforms and is also available from several vendors as a managed fully hosted service.  As part of their "TICK" stack, InfluxData provides tools to facilitate collecting data from a variety of sources, as well as tools for infrastructure monitoring, alert management, data visualization, and database management. The popular grafana visualization tools also work well with influxDB.  More information available [here](https://docs.influxdata.com/).
 
 IoTaWatt fully supports the influxDB HTTP API for sending data to influxDB at a specific interval of 5 seconds to one hour. Like other similar IoTaWatt services, continuity of updates is maintained despite outages that may interrupt the communications.
@@ -5,13 +9,14 @@ IoTaWatt fully supports the influxDB HTTP API for sending data to influxDB at a 
 This tutorial assumes you have established your own instance of influxDB or subscribed to a hosted service.  It does not attempt to explain how to install or use influx or any of the related visualization tools.  There's a whole universe of enthusiastic users at the [influxData](https://community.influxdata.com/) forum where you can get help with anything and everything.
 
 To configure the influxDB upload service in IoTaWatt, select it from the WebServer tab of the Setup menu.
+
 ![select influxDB](https://iotawatt.com/Images/wiki/selectInfluxDB.PNG)
 
 The **Add influxDB Service** menu appears:
 
 ![add influxDB](https://iotawatt.com/Images/wiki/addInfluxDB.png)
 
-Here you will specify what IoTaWatt is to upload to influxDB.
+Here you specify what you want IoTaWatt to upload.
 
 **post interval** is the number of seconds that each data point will represent. The tradeoff is between higher resolution (small interval) and minimizing the storage requirement of the data over time (larger interval). IoTaWatt accepts any value from 5 seconds to 3600 seconds (1 hour), in 5 second increments. Although not a strict requirement, it's best to use a number that is an even factor or multiple of one minute: 5, 10, 15, 20, 30, 60, 120, etc.
 
@@ -32,15 +37,15 @@ edit an existing tag by clicking on it's associated edit button, or add a new on
 
 **field-set** is the collection data _fields_ that you want to upload as part of the _measurement_. The editor uses the same "calculator" interface that is used create a script to generate the data using the various IoTaWatt inputs. Each field-key is the name entered in the calculator name specification, and the associated field-value is the result produced by the calculator script. At least one field must be specified.
 
-The units of the field set defaults to watts, which will be output to one decimal place.  The recognized units with their respective [decimal places] are:
-watts[1]
-volts[1]
-VA[1]
-pf[2]
-Hz[1]
-kW[3]
-wH[0]
-kWh[1]
+The units of the field set defaults to watts. Other recognized units are listed here. The units specification can cause different data to result from the same script.  For instance specifying wH vs watts will cause the input values used in the script to be wH or watts.
+* watts
+* volts
+* VA
+* pf
+* Hz
+* kW
+* wH
+* kWh
 
 The server will be started or restarted when a new or edited configuration is saved, as the case may be.  When starting the service, IoTaWatt queries the influx database for the last [most recent] measurement[+tag] that was posted.  If one is found, posting resumes from that point.  If none is found, IoTaWatt will upload start uploading the past week's data.  This may take awhile depending on the size of your measurements and the interval that you specified.
 
