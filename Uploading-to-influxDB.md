@@ -64,7 +64,11 @@ The units of the _field set_ defaults to watts. While Watts is the typical unit 
 * wH
 * kWh
 
-Once configured, a new influx service will be created.  The current state of the service and the date/time of last update will be displayed under the influxDB tab in the status display.  The service can be started and stopped using the start/stop button there. When a running influx service is changed, the service is automatically stopped and restarted.
+Once configured, a new influx service will be created.  The current state of the service and the date/time of last update will be displayed under the influxDB tab in the status display. 
+
+![influx status bar](http://iotawatt.com/Images/wiki/influxstatus.png)
+
+The service can be started and stopped using the start/stop button. When a running influx service is changed, the service is automatically stopped and restarted.
 
 ## variables
 
