@@ -1,4 +1,4 @@
-Note to ALPHA users:  This wiki reflects some changes that are not yet in the ALPHA release.  Specifically those relating to the units specification of the field-values.  It's a work in progress and will be done before this functionality advances beyond ALPHA.
+This functionality is incorporated into release 02_03_05 which is ALPHA update class as of this writing.
 
 ******************************************************************************************************************
 
