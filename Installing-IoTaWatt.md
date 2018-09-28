@@ -1,4 +1,4 @@
-IoTaWatt is intended to run on an ESP8266 based hardware device.  The schematic for the latest version of the hardware is available on this GitHub site.  This tutorial illustrates the specific hardware implementation that is built and sold by IoTaWatt, Inc. in North America, and also sold by OpenEnergyMonitor in Europe and worldwide, but also applies to any device built to the schematic and running the latest software release. The version 4 device looks like this:
+IoTaWatt is intended to run on an ESP8266 based hardware device.  The schematic for the latest version of the hardware is available on this GitHub site.  This tutorial illustrates the specific hardware implementation that is built and sold by IoTaWatt, Inc. in North America, and also sold by OpenEnergyMonitor in Europe and worldwide. It also applies to any device built to the schematic and running the latest software release. The version 4 device looks like this:
 
 ![IotaWatt version 4](http://iotawatt.com/Images/wiki/wikiinstall.jpg)
 
