@@ -8,7 +8,7 @@ Hover over Setup and then click Device in the dropdown menu.
 
 ![config device](http://iotawatt.com/Images/wiki/config_device1.png)
 
-You can change the **Device name** to another 8 character name if you wish. If you have more than one IoTaWatt you will need to do this so that they have unique names.  Remember, from now on, [Device name].local will be the name that you will use to access the device from your browser, and the Device name will be the password that you must use to configure for a different WiFi network. Should you change the **Device name**, the IoTaWatt will restart when you save.
+You can change the **Device name** to another 8 character name if you wish. If you have more than one IoTaWatt you will need to do this so that they have unique names. When you press save, the IoTaWatt will restart using the new name. From then on, [Device name].local will be the name that you will use to access the device from your browser, and the Device name will be the password that you must use to connect to the AP if configuring for a different WiFi network. 
 
 Set your local **Time Zone** relative to UTC time.  All of the measurements are time stamped using UTC, but the log messages and various reporting apps will use this factor to show the data in local time.
 
