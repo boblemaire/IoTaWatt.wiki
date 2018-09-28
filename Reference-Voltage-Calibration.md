@@ -1,4 +1,8 @@
-A prime component of electrical power is voltage.  Also, the AC line frequency is the heartbeat of the IoTaWatt.  A reliable and accurate AC voltage reference is very important. You should have installed the device with a 9-12Vac voltage reference transformer plugged into the channel zero 5mm power jack. If your initial configuration has this channel pre-configured, your LED will be glowing green blinking on the device because it is rhythmically sampling that voltage.
+A prime component of electrical power is voltage.  Also, the AC line frequency is the heartbeat of the IoTaWatt.  A reliable and accurate AC voltage reference is very important. You should have installed the device with a 9Vac voltage reference transformer plugged into the channel zero 5mm power jack. If your initial configuration has this channel pre-configured, your LED will be glowing green blinking on the device because it is rhythmically sampling that voltage.
+
+Various transformer models produce different voltages, and it's important to insure that the VT specified matches the model that you have installed.  To do this, select the inputs button in the Setup dropdown menu.
+
+![setup inputs](http://iotawatt.com/Images/wiki/setup_inputs2.png)
 
 At this point, IoTaWatt doesn't know exactly what VT has been connected, and can only make generalizations about AC reference.  We need to tell it what VT has been used, or supply generic parameters for a VT that it doesn't recognize. While running the config app, click the "Configure Inputs" button:
 
