@@ -4,17 +4,17 @@ A prime component of electrical power is voltage.  Also, the AC line frequency i
 
 Various transformer models produce different voltages, and it's important to insure that the VT specified matches the model that you have installed.  To do this, select the inputs button in the Setup dropdown menu.
 
-![setup voltage](http://iotawatt.com/Images/wiki/setup_inputs_voltage.png)
+![setup voltage](http://iotawatt.com/Images/wiki/setup_inputs_voltage_1.png)
 
 A list of all of the inputs will be displayed.  The first entry will be input 0 and a default VT should be configured.  Check to see if it's the same as your VT model.  It's OK to unplug the VT to check the model number printed on it.
 
 If your VT model doesn't match the model that is configured, you can easily change it.  Click on the input channel 0 button on the left.
 
-![config voltage](http://iotawatt.com/Images/wiki/config_input0_1.png)
+![config voltage](http://iotawatt.com/Images/wiki/config_input0_3.png)
 
 As you can see, the display changes to reveal the details of the input_0 configuration. 
  
-![config voltage model](http://iotawatt.com/Images/wiki/config_input0_select.png)
+![config voltage model](http://iotawatt.com/Images/wiki/config_input0_select1.png)
 
 If your make and model is is listed, select it from the list.  At this point, you can just click SAVE and the standard calibration for your VT will be used.  That calibration should be good for all but the most discerning users.  If you have access to a good voltmeter or other reliable high accuracy voltage reference, you can fine tune with the calibration procedure below, but for average users, you should be good to go on to the next step [Adding Power Channel CTs](https://github.com/boblemaire/IoTaWatt/wiki/Adding-Power-Channels-(CTs))
 
