@@ -1,22 +1,22 @@
-A prime component of electrical power is voltage.  Also, the AC line frequency is the heartbeat of the IoTaWatt.  A reliable and accurate AC voltage reference is very important. You should have installed the device with a 9Vac voltage reference transformer plugged into the channel zero 5mm power jack. If your initial configuration has this channel pre-configured, your LED will be glowing green blinking on the device because it is rhythmically sampling that voltage.
+Note: This page is updated to match release 02_03_16.  Prior releases may not look exactly as described here.
+
+A prime component of electrical power is voltage.  Also, the AC line frequency is the heartbeat of the IoTaWatt.  A reliable and accurate AC voltage reference is very important. You should have installed the device with a 9Vac voltage reference transformer plugged into the channel zero 5mm power jack. If your initial configuration has this channel pre-configured, your LED will be glowing green because it is rhythmically sampling that voltage.
 
 Various transformer models produce different voltages, and it's important to insure that the VT specified matches the model that you have installed.  To do this, select the inputs button in the Setup dropdown menu.
 
-![setup inputs](http://iotawatt.com/Images/wiki/setup_inputs2.png)
+![setup voltage](http://iotawatt.com/Images/wiki/setup_inputs_voltage.png)
 
-At this point, IoTaWatt doesn't know exactly what VT has been connected, and can only make generalizations about AC reference.  We need to tell it what VT has been used, or supply generic parameters for a VT that it doesn't recognize. While running the config app, click the "Configure Inputs" button:
+A list of all of the inputs will be displayed.  The first entry will be input 0 and a default VT should be configured.  Check to see if it's the same as your VT model.  It's OK to unplug the VT to check the model number printed on it.
 
-![Configure VT](http://iotawatt.com/Images/wiki/config_inputs.png)
+If your VT model doesn't match the model that is configured, you can easily change it.  Click on the input channel 0 button on the left.
 
-Click on the "0" to edit the voltage channel:
+![config voltage](http://iotawatt.com/Images/wiki/config_input0_1.png)
 
-![Edit VT 0](http://iotawatt.com/Images/wiki/config_vt0.png)
+As you can see, the display changes to reveal the details of the input_0 configuration. 
  
-Click the Model dropdown menu:
+![config voltage model](http://iotawatt.com/Images/wiki/config_input0_select.png)
 
-![Model Dropdown Menu](http://iotawatt.com/Images/wiki/config_vt_model.png)
-
-If your make and model is listed, select it from the list.  At this point, you can just click SAVE and the standard calibration for your VT will be used.  That calibration should be good for all but the most discerning users.  If you have access to a very good voltmeter or other reliable high accuracy voltage reference, you can fine tune with the calibration procedure below, but for average users, you should be good to go on to the next step [Adding Power Channel CTs](https://github.com/boblemaire/IoTaWatt/wiki/Adding-Power-Channels-(CTs))
+If your make and model is is listed, select it from the list.  At this point, you can just click SAVE and the standard calibration for your VT will be used.  That calibration should be good for all but the most discerning users.  If you have access to a good voltmeter or other reliable high accuracy voltage reference, you can fine tune with the calibration procedure below, but for average users, you should be good to go on to the next step [Adding Power Channel CTs](https://github.com/boblemaire/IoTaWatt/wiki/Adding-Power-Channels-(CTs))
 
 If your VT wasn't listed in the dropdown above, the generic entry is a reasonable starting point that will get you in the ball park for your 9-12Vac adapter. If your country is 230V or 240V select "generic240V".  Now you must perform the calibration procedure below.
 
@@ -33,7 +33,7 @@ As instructed on the page, click save to record the calibration factor.  The new
 
 ![input status screen](http://iotawatt.com/Images/wiki/status_voltage.png)
 
-Check that the voltage displayed is still in the ball park.  If not, repeat the calibration procedure.
+Wait a few seconds then check that the voltage displayed is still in the ball park.  If not, repeat the calibration procedure.
 
 Once calibration is complete and verified, you will not need to do it again unless you change your VT transformer.  The IoTaWatt has a very accurate internal calibration reference and will maintain its accuracy indefinitely. You should have no further need for the voltmeter.
 
