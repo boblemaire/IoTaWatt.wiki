@@ -1,36 +1,44 @@
 #### Overview
 
-The configuration app can provide a continuous updating display of the sample rates, running time, voltage, frequency, power and power-factor data that is being collected.  Simply click the **Status** button.
+The configuration app can provide a continuous updating display of many aspects of IoTaWatt operation.  The output is organized into expandable tabs containing various categories of information. Simply click the **Status** button. 
 
-![Status Display](https://www.iotawatt.com/Images/wiki/status.png)
-#### Samples per AC cycle
+![Status Display](https://www.iotawatt.com/Images/wiki/status_main_0.png)
 
-The recent average of the number of samples that the IoTaWatt collects each time it samples a channel. It will be around 630 if you are in a 60Hz country (As in the USA), or 750 if you are in a 50Hz country.
+The initial display will always have the Inputs/Outputs Status tab expanded.  Simply clicking on that tab, or any of the other tabs, will toggle them between expanded and collapsed. The various tabs as of this writing are detailed as follows:
 
-#### AC Cycles sampled per second
+***
 
-The recent average rate that the IoTaWatt sampled input channels. The maximum is 40 times per second at 60Hz, and 33 at 50Hz.  In practice, the average is less than the theoretical maximum because the device does other things in addition to sampling, but most of the time the rate should be 80%-95% of the maximum.
+![Status I/O](https://www.iotawatt.com/Images/wiki/status_tab_inputOutput_0.png)
 
-#### Running Time 
+This tab lists all of the configured input channels on the left, and all of the defined outputs on the right. Both columns show the current measurement value. Input channels values are in Watts or Volts for CT and VT channels respectively.  CT channels also will display the power-factor (PF) when the power is sufficient to develop that reliably.
+Output channel values are in the units configured.  They may be Volts, Watts, Amps, VA, Hz, or PF.
+All values are damped, which is to say they are averaged with an exponential decay algorithm so that they will not jump around excessively.  That said, the algorithm does respond to large changes quickly and settles in on small changes within a few seconds.
 
-The time (dd:hh:mm:ss) that the IoTaWatt has been running since it was last restarted.  In general, the IoTaWatt should run indefinitely unless the power fails or it is deliberately restarted. If the running time is always low and there is no obvious reason for it, there may be a problem that is causing it to restart frequently.  The device is very robust and should not lose more than a few seconds of data during a restart, but the cause of frequent unexplained restarts should be investigated.
+***
 
-#### Inputs
+![Status Statistics](https://www.iotawatt.com/Images/wiki/status_tab_statistics_0.png)
 
-Each of the configured input channels listed with their associated measurements. Voltage reference channels (typically channel 0) will show the present voltage.  Power channels will show the present load in watts. Notice that the "Fridge" channel name is preceded by the symbol ↺. That means the CT is installed reversed and is reading negative current.  IoTaWatt is correcting the value and reporting positive watts.  The symbol is simply a way to let you know that the CT is reversed.
+The statistics tab provides insight into the current operation of the IoTaWatt with the following information:
+* Firmware version: Release of IoTaWatt firmware.
+* Running Time: Since last restart.
+* free Heap: An indication of the working memory available to the firmware.
+* Samples per AC cycle: Average samples IoTaWatt is achieving when sampling a channel.
+* AC cycles sampled/second: Average number of channels that are measured per second.
+* Hz: Current AC frequency.
 
-#### Outputs
+***
 
-Outputs are computed using one or more input channel values. See the "Configure Outputs" section to find out more about how to create outputs and specify the way they are calculated. 
+![Status Emoncms/infuxDB](https://www.iotawatt.com/Images/wiki/status_tab_emoninflux_0.png)
 
-### Data Logs
+These tabs appear when data upload to Emoncms and/or influxDB has been configured.  They indicate the state of the services that are responsible for sending the data to the respective server.
+* Start/Stop button: Use this to pause and resume uploading data.  This button works asynchronously, and may take awhile to perform the action. Pressing multiple time may cause it to go out of sync.  Use it carefully.
+* Running/Stopped: The current state of the service.
+* Last Update: Data/time of the last data sent to the server.
 
-IoTaWatt maintains historical data in data log files. As of this writing, there are two logs: Current and History. Where the two overlap, the data is identical. Queries from the local graph application will automatically select the most appropriate log to retrieve from based on the nature of the request, availability of the data at the requested resolution, and speed of retrieval.
+***
 
-#### Current Log
+![Status Data Logs](https://www.iotawatt.com/Images/wiki/status_tab_datalog_0.png)
 
-The Current log maintains sample data at 5 second intervals, and has a capacity of a little over a year. Once full, it wraps around seamlessly and overwrites the oldest data as new entries are created.  The date/time ranges represented in the log are displayed.  If the current log is deleted, a new one will be automatically created. 
+This tab displays the date/time of the first and last entry in both the Current Log and the History Log.  These dates may take a few seconds to become accurate as the IoTaWatt starts. The History Log should begin from the data/time when the IoTaWatt was first installed, or when the History log was last created after being deleted.  It should increment every minute while the unit is running.
 
-#### History Log
-
-The History Log is identical to the Current Log except that it maintains the sample data at 60 second intervals. This log is created from the Current log and if deleted, will be automatically recreated from the Current Log.  
+The Current Log contains up to a year's worth of data, and maintains that data at 5 second resolution.  When the approximate year capacity is reached, it will "wrap" back around and begin writing over the oldest entries.  Newer logs will show the same start date as the History Log.  As the log ages and reaches capacity, the start date/time will advance at 5 second intervals along with the ending date/time.
