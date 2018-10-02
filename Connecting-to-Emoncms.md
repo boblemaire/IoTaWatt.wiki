@@ -1,6 +1,6 @@
-Emoncms.org is an open-source system that stores time-series data and has multiple reporting apps developed by the authors as well as apps contributed by users in the open community.  The graph application used locally by IoTaWatt is a fork of that effort.
+[Emoncms.org](https://emoncms.org) is an open-source system that stores time-series data and has multiple reporting apps developed by the authors as well as apps contributed by users in the open community.  The graph application used locally by IoTaWatt is a fork of that effort.
 
-Configuring an IoTaWatt to upload to Emoncms.org is easy.  First, go to Emoncms.org and establish an account.  As of this writing, there is no cost to use the service.
+Configuring an IoTaWatt to upload to Emoncms.org is easy.  First, go to Emoncms.org and establish an account.  There is a nominal fee to use Emoncms that should amount to a few dollars per month for a typical IoTaWatt user. 
 
 After establishing an account, run the IoTaWatt configuration application, hover over the Setup menu button and click the Setup Web Server dropdown button.
 
@@ -8,7 +8,7 @@ After establishing an account, run the IoTaWatt configuration application, hover
 
 Choose Emoncms. 
 
-![Config emoncms](http://iotawatt.com/Images/wiki/config_emoncms.png)
+![Config emoncms](http://iotawatt.com/Images/wiki/config_emoncms_0.png)
 
 Here you will specify how IoTaWatt is to upload its data to Emoncms. 
 
@@ -17,6 +17,8 @@ Here you will specify how IoTaWatt is to upload its data to Emoncms.
 **post interval** is the number of seconds that each data point will represent. The tradeoff is between higher resolution (small interval) and minimizing the storage requirement of the data over time (larger interval). IoTaWatt accepts any value from 5 seconds to 3600 seconds (1 hour), in 5 second increments. Because of the way Emoncms reports, it's best to use a number that is an even factor or multiple of one minute: 5, 10, 15, 20, 30, 60, 120, etc.
 
 **bulk send** is the number of interval postings to aggregate into a single posting request. Specifying 1 will send a data packet to Emoncms at each interval.  If your interval is 5 or 10, it will send a packet every 5 or 10 seconds.  That's fairly inefficient and can be problematic when there are internet connectivity issues. By specifying a larger bulk send, IoTaWatt will aggregate the posting data for that many intervals and send the data in one packet. For instance if your interval is 10 seconds, specifying bulk send = 3 will cause data to be sent every 30 seconds. Large bulk send values will cause any real-time dashboards in Emoncms to update less frequently, so you should strike a balance. IoTaWatt keeps all of the data in local storage, so there is no risk of losing data by using this feature. Should there be any failure to deliver, IoTaWatt will pick up with the last successful posting when the problem resolves itself.
+
+**upload history from** When just starting a new Emoncms feed, you can specify a date from which to upload historical data.  To the extent that the data is available in the local datalog, IoTaWatt will bulk upload the historical data to Emoncms.  The bulk upload can take anywhere from several minutes to a day or more depending on the time-frame and the upload speed. Regardless, the historical upload is done in the background and will not significantly affect normal operation.
 
 **server URL** This is the URL of the emoncms.org server.  It defaults to the Emoncms.org website, but the software is open, so you may maintain your own server (software on GitHub) or you may buy one of the OpenEnergy.org products that run a version of the software on a raspberry-pi. When using a local instance of Emoncms, you can use the IP format with optional port number.  An example might be 192.168.0.112:80/emoncms.
 
