@@ -2,7 +2,7 @@ The message log is the IoTaWatt's Diary.  It makes notes about various events th
 
 The primary method of accessed the message log is by hovering over the Tools main menu button and clicking the Message Log button.  The config utility will cause your browser to download and display the most recent 10000 characters in the log. You can access the entire log by using the [File Manager](https://github.com/boblemaire/IoTaWatt/wiki/File-Manager-and-Editor) app to download the file /iotawatt/iotamsgs.txt and viewing with a text file editor.
 
-With the exception of the first messages after startup, all of the messages in the log will have a data and time stamp.  Messages issued by one of the IoTaWatt Services will begin with the name of the service followed by a colon, as in this message issued from the datalog Service indicating it has successfully started.
+With the exception of the first messages after startup, all of the messages in the log will have a date and time stamp.  Messages issued by one of the IoTaWatt Services will begin with the name of the service followed by a colon, as in this message issued from the datalog Service indicating it has successfully started.
 
 `12/23/17 21:57:06 dataLog: service started.`
 
