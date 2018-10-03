@@ -1,11 +1,11 @@
-If you are uploading your data to Emoncms.org, there are a variety of ways to organize and view your voltage, power and energy use.  The server is fast and accessible from any place where there is internet connectivity.  But there are some circumstances under which you may want to access your data locally:
+If you are uploading your data to Emoncms.org or influxDB, there are a variety of ways to organize and view your voltage, power and energy use.  The servers are fast and accessible from any place where there is internet connectivity.  But there are some circumstances under which you may want to access your data locally:
 
-* You are not using Emoncms to save your data.
+* You are not using Emoncms or influxDB to save your data.
 * You require finer resolution than is used in your Emoncms feeds.
 * You have output channels defined on your IotaWatt that are not replicated on Emoncms.
 * You want to post-process and view historic data using IotaWatt's output channel feature.
 
-The local graphing feature is a fork of the Emoncms graphing application adapted to report the input and output channels of IotaWatt using the local LAN.  It is available on devices connected to the same WiFi network as the IotaWatt.
+The local graphing feature is derived from the Emoncms graphing application and adapted to report the input and output channels of IotaWatt using the local LAN.  It is available on devices connected to the same WiFi network as the IotaWatt or on the internet using local port forwarding.
 
 From the configuration app click on the Graph main menu button.
 
