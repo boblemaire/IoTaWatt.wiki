@@ -37,11 +37,11 @@ The configured WiFi network is unavailable and the real-time-clock is not runnin
 
 IoTaWatt is having trouble accessing the SDcard inside the device.  This typically happens during a restart of the device. You will need to power off the device and open it up by removing the four screws located under the rubber feet.  Check that the SDcard is firmly seated in the socket and retry.
 
-If problem persists, your card may have failed. You can try to insert the card into a computer that accepts SD cards to see if it can be read.  If so, the problem is probably the IoTaWatt SD card socket and the device will need to be repaired or replaced.  The good news is that the card should work in a replacement device and pick up where you left off with all historical data intact.
+If problem persists, your card may have failed. You can try to insert the card into a computer that accepts SD cards to see if it can be read.  If so, the problem is probably the IoTaWatt SD card socket and the device will need to be replaced.  The good news is that the card should work in a replacement device and pick up where you left off with all historical data intact.
 
 If your card cannot be read by another device, it is probably the card itself. Unfortunately, these things do fail from time-to-time. To be sure, insert any other available SDcard and try to restart.  If the error indication changes to something else, it is probably a failure of the SDcard.  Sadly, you will need to obtain a new one and initialize it with the files that are in the SD directory of the GitHub project.  All historical data is lost and you will need to reconfigure the device as if were new.
 
 #### red-red-red
 
-This is the catch-all panic code, where the firmware has detected a fatal situation that is impossible to deal with.  Possibly there will be some diagnostic clues in the message log, or it may require connecting a serial terminal to the USB port to obtain further diagnostics.  Problems in this category are beyond the scope of this guide.
+This is the catch-all panic code, where the firmware has detected a situation that should not happen, or is impossible to deal with.  Possibly there will be some diagnostic clues in the message log, or it may require connecting a serial terminal to the USB port to obtain further diagnostics.  Problems in this category are beyond the scope of this document.
 
