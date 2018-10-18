@@ -29,6 +29,10 @@ IoTaWatt is having trouble connecting to the WiFi network.
 If this is a new IoTaWatt, or the network has changed, you will need to [specify a new network](https://github.com/boblemaire/IoTaWatt/wiki/Connecting-to-WiFi).
 Otherwise, wait several minutes and the LED pattern should change to a new code.  Follow the advice for that code.
 
+#### red-green-red
+
+A corrupted datalog (current or history) has been discovered.  The file is being scanned from beginning top end and a diagnostic file will be created.  This can take an hour or more for large logs.  Allow to run to completion, after which the log will be removed and a new log created.
+
 #### red-red-green
 
 The configured WiFi network is unavailable and the real-time-clock is not running.  IoTaWatt can run without WiFi, but it cannot accumulate log data if it doesn't know what time it is, and it sets the real-time-clock from the internet. Determine the problem with your WiFi network or connect to a new network.
