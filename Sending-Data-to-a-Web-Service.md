@@ -8,5 +8,5 @@ IoTaWatt can support multiple upload services simultaneously, so it's not necess
 
 To initiate configuration of any web server, select the Setup Web Server tab and select a server you would like to use from the dropdown list. If you previously configured a web service and wish to discontinue reporting there, select it and then delete it.
 
-* [Connecting to influxDB](https://github.com/boblemaire/IoTaWatt/wiki/Connecting-to-influxdb) 
+* [Connecting to influxDB](https://github.com/boblemaire/IoTaWatt/wiki/Uploading-to-influxDB) 
 * [Connecting to Emoncms](https://github.com/boblemaire/IoTaWatt/wiki/Connecting-to-eMonCMS)
