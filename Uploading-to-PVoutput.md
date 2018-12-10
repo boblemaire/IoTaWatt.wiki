@@ -26,11 +26,14 @@ All that's left is to specify the data to upload. Under **Status Outputs**, clic
 
 As you can see, it's the standard calculator/script interface.  The illustration shows the dropdown menu associated with the name.  There are nine data items that can be uploaded.  Of the nine, `generation`, `consumption`, and `voltage `are standard.  The six `extended_1(v7)` through `extended_6(v12)` entries are additional data that can be uploaded in donation mode. At a minimum, you will need to configure either generation, consumption or both.
 
-**generation** Specify this if you have a solar PV system.  Select the IoTaWatt input that measures your inverter output. 
+**generation** Specify this if you have a solar PV system.  Select the IoTaWatt input that measures your inverter output.
+ 
 **consumption** is the amount of power you use. There are two general cases for this depending on where the solar power is introduced into your system.
 1. If the inverter feeds in before the mains breaker, then consumption is simply the value of your mains: `(main_1 + main_2)`
-1. If the inverter feeds in after the mains breaker, i.e. into a breaker inside your panel, then your consumption is the sum of the mains and the solar. However, that number will be negative when you are generating more than you are consuming, so you need to use the max function of the calculator to only show positive consumption: `(main_1 + main_2 + solar) max 0`
-**voltage** PVoutput will record and plot your voltage.  Most users will simply use the channel_0 voltage input for this.
+1. If the inverter feeds in after the mains breaker, i.e. into a breaker inside your panel, then your consumption is the sum of the mains and the solar. However, that number will be negative when you are generating more than you are consuming, so you need to use the max function of the calculator to only show positive consumption: `(main_1 + main_2 + solar) max 0` 
+
+**voltage** PVoutput will record and plot your voltage.  Most users will simply use the channel_0 voltage input for this. 
+
 **extended_1(v7) - extended_6(v12)**: These are the extended values that you can record when you make a donation to PVoutput. Some of the PVoutput documentation refers to then as extended_1 through extended_6, other places they are called v7 through v12.  They are the same.
 
 When all of the outputs are specified, click Save.  The PVoutput service will start and uploading will begin.  You can monitor the progress in the PVoutput tab of the Status display.
