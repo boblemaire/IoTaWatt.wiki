@@ -16,12 +16,20 @@ Under Live Settings, set the interval to 5 minutes and double check that the tim
 
 It's time to configure IoTaWatt to upload to the new account.  From within the IoTaWatt configuration app, click Setup/Web Server and then select PVoutput from the dropdown menu.
 
-[PVoutput Add](https://iotawatt.com/Images/wiki/PVoutputAdd_0.png)  
+![PVoutput Add](https://iotawatt.com/Images/wiki/PVoutputAdd_0.png)  
 
 Copy and paste the `API Key` and `System Id` from the PVoutput system page.  For now, set `upload history from` to a recent date like yesterday. Do not check the `Reload History` box.
 
-All that's left is to specify the data to upload using the calculator/script system as in all the other output specifications in IoTaWatt.  Under **Status Outputs**, click the `Add` button.
-[Add Status](https://iotawatt.com/Images/wiki/PVoutputAddStatus.PNG)
+All that's left is to specify the data to upload. Under **Status Outputs**, click the `Add` button.
+
+![Add Status](https://iotawatt.com/Images/wiki/PVoutputAddStatus.PNG)
+
+As you can see, it's the standard calculator/script interface.  The illustration shows the dropdown menu associated with the name.  There are nine data items that can be uploaded.  Of the nine, `generation`, `consumption`, and `voltage `are standard.  The six `extended_1(v7)` through `extended_6(v12)` entries are additional data that can be uploaded in donation mode. At a minimum, you will need to configure either generation, consumption or both.
+
+generation Specify this if you have a solar PV system.  Select the IoTaWatt input that measures your inverter output.
+consumption is the amount of power you use, as a positive number
+
+
 
 
 
