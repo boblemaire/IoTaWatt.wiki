@@ -11,6 +11,7 @@
 * [Device Status Display](https://github.com/boblemaire/IoTaWatt/wiki/Device-Status-Display)
 * [Configuring Outputs](https://github.com/boblemaire/IoTaWatt/wiki/Configuring-Output-Channels)
 * [Sending Data to a Web Service](https://github.com/boblemaire/IoTaWatt/wiki/Sending-Data-to-a-Web-Service)
+   * [Uploading to PVoutput](https://github.com/boblemaire/IoTaWatt/wiki/Uploading-to-PVoutput)
    * [Uploading to influxDB](https://github.com/boblemaire/IoTaWatt/wiki/Uploading-to-influxDB)
    * [Uploading to Emoncms](https://github.com/boblemaire/IoTaWatt/wiki/Connecting-to-eMonCMS)
 * [Troubleshooting](https://github.com/boblemaire/IoTaWatt/wiki/Troubleshooting)
