@@ -1,4 +1,8 @@
-## Welcome to the IoTaWatt wiki!
+This Wiki is frozen in time on Jan 11, 2019.
+
+Full documentation is now available at:
+
+## [iotawatt.readthedocs.io](https://iotawatt.readthedocs.io)
 
 Use the navigation links in the sidebar to find out more about IoTaWatt --->
 
