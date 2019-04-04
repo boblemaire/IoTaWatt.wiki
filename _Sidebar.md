@@ -2,7 +2,7 @@
 
 * [Community Forum](https://community.iotawatt.com/)
 * [Get an IoTaWatt](https://github.com/boblemaire/IoTaWatt/wiki/Get-an-IoTaWatt)
-* [Documantation](https://docs.iotawatt.com)
+* [Documentation](http://docs.iotawatt.com)
 * [Connecting to WiFi](https://github.com/boblemaire/IoTaWatt/wiki/Connecting-to-WiFi)
 * [Online Configuration Demo](https://github.com/boblemaire/IoTaWatt/wiki/Configuration-App-Demo-Mode)
 * [Device Configuration](https://github.com/boblemaire/IoTaWatt/wiki/Device-Configuration)
