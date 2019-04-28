@@ -1,1 +1,0 @@
-There's a community forum setup at [https://community.iotawatt.com/](community.iotawatt.com).  You can go there to get help, share experiences, or read about the latest developments with IoTaWatt.
